@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "PCL-CE.Hub (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "PCL-CE.Hub (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
